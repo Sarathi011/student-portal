@@ -1,0 +1,33 @@
+.profile-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.profile-card{
+    width:700px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.profile-card h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.profile-card table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.profile-card td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+.profile-card tr:nth-child(even){
+    background:#f8f8f8;
+}
